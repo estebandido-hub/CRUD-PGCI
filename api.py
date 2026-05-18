@@ -32,18 +32,18 @@ def matematicas_nivel_1():
     preguntas = [
 
         {
-            "pregunta": "¿Cuánto es 5 + 3?",
-            "respuesta": "8"
+            "pregunta": "¿La unidad de medida de las resistencias son los Ohmnios?",
+            "respuesta": "Si"
         },
 
         {
-            "pregunta": "¿Cuánto es 10 - 4?",
-            "respuesta": "6"
+            "pregunta": "¿Para generar una tupla debo escribir esto: []?",
+            "respuesta": "No"
         },
 
         {
-            "pregunta": "¿Cuánto es 2 x 3?",
-            "respuesta": "6"
+            "pregunta": "Si la matríz es de 3x2 ¿tiene 2 filas?",
+            "respuesta": "No"
         }
     ]
 
@@ -61,18 +61,18 @@ def matematicas_nivel_2():
     preguntas = [
 
         {
-            "pregunta": "¿Cuánto es 15 x 8?",
-            "respuesta": "120"
+            "pregunta": "¿Obtenemos Newton si multiplicamos Kilogramos por metro sobre segundo cuadrado?",
+            "respuesta": "Si"
         },
 
         {
-            "pregunta": "¿Cuánto es 144 / 12?",
-            "respuesta": "12"
+            "pregunta": "Si tengo una función f(x) y está elevada al cuadrado, ¿su gráfica es lineal?",
+            "respuesta": "No"
         },
 
         {
-            "pregunta": "¿Cuánto es 7²?",
-            "respuesta": "49"
+            "pregunta": "¿Puedo hacer privado un atributo usando el doble *?",
+            "respuesta": "No"
         }
     ]
 
@@ -90,18 +90,18 @@ def matematicas_nivel_3():
     preguntas = [
 
         {
-            "pregunta": "¿Cuánto es la raíz cuadrada de 169?",
-            "respuesta": "13"
+            "pregunta": "En física, ¿Si el periodo de una onda aumenta, disminuye su frecuencia?",
+            "respuesta": "Si"
         },
 
         {
-            "pregunta": "Si x² = 81, ¿cuánto es x?",
-            "respuesta": "9"
+            "pregunta": "¿En Flask, una ruta puede devolver directamente un diccionario en formato JSON?",
+            "respuesta": "Sí"
         },
 
         {
-            "pregunta": "¿Cuánto es 3³ + 4²?",
-            "respuesta": "43"
+            "pregunta": "Si la frecuencia de una onda aumenta y la velocidad se mantiene constante, ¿la longitud de onda aumenta?",
+            "respuesta": "No"
         }
     ]
 
